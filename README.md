@@ -36,3 +36,9 @@ Orders → Order Items → Products was represented using relationships rather t
 
 ## Next step for reproducibility
 Add the authentic, sanitized PBIX/TWBX after reviewing permissions, workbook parameters, embedded data, and data-source credentials. Document the original dataset's terms without copying raw records. Validate key uniqueness, join cardinality, distinct order counts, and cross-filter behavior.
+
+## Dataset attribution
+
+Original dataset: [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/olistbr/brazilian-ecommerce/home/), listed under CC BY-NC-SA 4.0. This case study links to the source; the raw dataset is not redistributed.
+
+[Original LinkedIn project post](https://www.linkedin.com/feed/update/urn:li:share:7544092573011738624/).
